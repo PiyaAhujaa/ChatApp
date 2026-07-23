@@ -16,4 +16,4 @@ const ConvSchema = new mongoose.Schema({
 },{ timestamps: true})
 
 const Conv= mongoose.model("Conv", ConvSchema)
-export default conv
+export default Conv
